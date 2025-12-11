@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NovaByte AI</title>
+    <link rel="stylesheet" href="/css/chat.css">
+    <script defer src="/js/chat.js"></script>
+</head>
+
+<body>
+<div class="container">
+    <!-- HEADER WITH LOGO + NAME -->
+    <header class="header">
+        <img src="/img/ai.png" class="logo">
+        <h2>NovaByte AI</h2>
+
+        <!-- Dark Mode Toggle -->
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- CHAT WINDOW -->
+    <div id="chatWindow" class="chat-window"></div>
+
+    <!-- Typing Indicator -->
+    <div id="typing" class="typing hidden">
+        <img src="/img/ai.png" class="avatar typing-avatar">
+        <div class="typing-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+
+    <!-- INPUT BOX -->
+    <div class="input-area">
+        <input id="userInput" type="text" placeholder="Ask NovaByte AI...">
+        <button id="voiceBtn" class="voice-btn">🎤</button>
+        <button id="sendBtn" class="send-btn">➤</button>
+    </div>
+</div>
+</body>
+</html>
